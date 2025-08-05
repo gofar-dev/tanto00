@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Portofolio Tanto</title>
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #f44336;
+      font-family: 'Courier New', monospace;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #111;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 2px solid red;
+    }
+
+    header h1 {
+      font-size: 40px;
+      animation: shake 0.5s infinite;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ff4444;
+      border-bottom: 1px solid #ff0000;
+      padding-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "🔥 ";
+    }
+
+    img {
+      width: 300px;
+      margin-top: 20px;
+      border: 5px solid #f00;
+      border-radius: 15px;
+      box-shadow: 0 0 30px red;
+      animation: gila 0.3s infinite;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    button {
+      display: block;
+      margin: 30px auto;
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #222;
+      color: #fff;
+      border: 2px solid #f00;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #440000;
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(1px, 1px); }
+      25% { transform: translate(-1px, -2px); }
+      50% { transform: translate(-3px, 0px); }
+      75% { transform: translate(3px, 2px); }
+      100% { transform: translate(1px, -1px); }
+    }
+
+    @keyframes gila {
+      0% { transform: rotate(1deg); }
+      25% { transform: rotate(-1deg); }
+      50% { transform: rotate(2deg); }
+      75% { transform: rotate(-2deg); }
+      100% { transform: rotate(1deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tanto Sang Developer Ngaco</h1>
+    <p>"Membuat bug sejak 2007"</p>
+  </header>
+
+  <section>
+    <h2>🧠 Tentang Saya</h2>
+    <p>Nama saya Tanto. Saya seorang developer tidak jelas yang suka ngoding sambil tidur. Project saya sering error, tapi itu adalah seni.</p>
+    <img src="https://i.pinimg.com/originals/ed/2b/2f/ed2b2fa2c2ee68142f8fa03bc8e5dfdd.jpg" alt="Tanto Ketawa Gila">
+  </section>
+
+  <section>
+    <h2>🛠 Skill Palsu</h2>
+    <ul>
+      <li>Ngetik cepat tapi salah semua</li>
+      <li>Bikin website yang tidak bisa dibuka</li>
+      <li>Copy paste StackOverflow tanpa baca</li>
+      <li>Bikin error 404 yang estetik</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📂 Projek Ngaco</h2>
+    <ul>
+      <li>Aplikasi Kalkulator tapi hasilnya selalu 404</li>
+      <li>Website toko online tanpa tombol beli</li>
+      <li>Bot yang cuma ngetawain user</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📞 Kontak</h2>
+    <p>Email: tantongaco@bugmail.com</p>
+    <p>Instagram: @tanto_error</p>
+    <button onclick="playLaugh()">Klik untuk ketawa</button>
+  </section>
+
+  <footer>
+    &copy; 2025 Portofolio Ngaco Tanto. Dibuat sambil ngopi dan error.
+  </footer>
+
+  <!-- Suara tawa jahat -->
+  <audio id="evilLaugh">
+    <source src="https://www.myinstants.com/media/sounds/evil-laugh.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function playLaugh() {
+      const laugh = document.getElementById('evilLaugh');
+      laugh.pause();
+      laugh.currentTime = 0;
+      laugh.play();
+      alert("HAHAHAHA!! TANTO IS LAUGHING AT YOU 😈");
+    }
+  </script>
+
+</body>
+</html>
